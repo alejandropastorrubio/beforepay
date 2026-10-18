@@ -1,12 +1,12 @@
 # A 60-second demo
 
-1. Open [BeforePay](https://aleetreny.github.io/beforepay/).
+1. Open [BeforePay](https://alejandropastorrubio.github.io/beforepay/).
 2. In **Try a simulation**, choose **PayPal hidden-destination trick**. Point to the large address: `paypal.com@` is a decoy; the browser goes to `payments.example`.
 3. Show **Interpretable checks** and filter to **Needs attention**. Every finding has a reason; absent external feeds remain **Not checked**.
 4. Choose **New check**, then **PayPal checkout** in the simulation panel. The reference domain is recognised, but the actual receiving merchant remains unknown.
 5. Choose **PayPal.Me recipient unknown**. Explain that the provider's domain does not authenticate the account holder.
 6. To demonstrate real lookups, paste `https://www.paypal.com/checkoutnow` into the input. Open **Domain registration age** and **Public DNS availability**. Availability depends on the network and registry; the rules still return a report if lookups fail.
-7. For QR input, [save this QR](https://aleetreny.github.io/beforepay/demo-qr-warning.png) and use **Upload screenshot**. It contains the illustrative `@` trick.
+7. For QR input, [save this QR](https://alejandropastorrubio.github.io/beforepay/demo-qr-warning.png) and use **Upload screenshot**. It contains the illustrative `@` trick.
 
 ## Say what is real
 

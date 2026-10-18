@@ -4,12 +4,12 @@
 <h1 align="center">BeforePay</h1>
 <p align="center"><strong>Know before you pay.</strong><br />Understand a payment link before your money leaves.</p>
 <p align="center">
-  <a href="https://aleetreny.github.io/beforepay/">Open the app</a> ·
+  <a href="https://alejandropastorrubio.github.io/beforepay/">Open the app</a> ·
   <a href="#try-the-three-paypal-examples">Try the demo</a> ·
   <a href="docs/methodology.md">How the checks work</a>
 </p>
 <p align="center">
-  <a href="https://github.com/aleetreny/beforepay/actions/workflows/pages.yml"><img src="https://github.com/aleetreny/beforepay/actions/workflows/pages.yml/badge.svg" alt="Build and Pages deployment" /></a>
+  <a href="https://github.com/alejandropastorrubio/beforepay/actions/workflows/pages.yml"><img src="https://github.com/alejandropastorrubio/beforepay/actions/workflows/pages.yml/badge.svg" alt="Build and Pages deployment" /></a>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" alt="React 19" />
 </p>
@@ -28,9 +28,9 @@ These examples run the real address rules with no fabricated registry dates or t
 
 | Example | Open the report | What it demonstrates |
 | --- | --- | --- |
-| Official PayPal address | [PayPal checkout](https://aleetreny.github.io/beforepay/?demo=paypal-official) | Recognised provider domain; receiving merchant remains unknown. |
-| Disguised destination | [The `@` trick](https://aleetreny.github.io/beforepay/?demo=paypal) | `paypal.com@payments.example` goes to `payments.example`. |
-| Personal payment | [PayPal.Me](https://aleetreny.github.io/beforepay/?demo=paypal-personal) | A handle does not establish who owns the receiving account. |
+| Official PayPal address | [PayPal checkout](https://alejandropastorrubio.github.io/beforepay/?demo=paypal-official) | Recognised provider domain; receiving merchant remains unknown. |
+| Disguised destination | [The `@` trick](https://alejandropastorrubio.github.io/beforepay/?demo=paypal) | `paypal.com@payments.example` goes to `payments.example`. |
+| Personal payment | [PayPal.Me](https://alejandropastorrubio.github.io/beforepay/?demo=paypal-personal) | A handle does not establish who owns the receiving account. |
 
 **QR demo:** [download this QR image](public/demo-qr-warning.png), then use **Scan QR** on another device or **Upload screenshot**. Its payload is the illustrative `@` trick, not a live payment.
 
@@ -66,7 +66,7 @@ Domain age, DNS, HTTPS and a similar company name cannot verify a merchant. The 
 Use Node.js 24 LTS and npm.
 
 ```bash
-git clone https://github.com/aleetreny/beforepay.git
+git clone https://github.com/alejandropastorrubio/beforepay.git
 cd beforepay
 npm ci
 npm run dev
@@ -103,4 +103,4 @@ GitHub Actions builds and publishes `dist/` to Pages on every push to `main`. Th
 
 ## Provenance
 
-Built for the Fintech Hackathon in London, 13 October 2026. This edition continues the team prototype in [u199327/beforepay](https://github.com/u199327/beforepay), with its original Git author history retained. Original report and pitch documents are preserved in [docs/archive](docs/archive/README.md); they describe an earlier snapshot.
+Built for the Fintech Hackathon in London, 13 October 2026, by Alejandro Pastor Rubio, Alejandro Treny, Ignacio Ortiz Serratosa and Alonso Quezada. BeforePay reached the Top 5 and pitched in the final round. This edition includes later updates from [aleetreny/beforepay](https://github.com/aleetreny/beforepay), with the original Git author history retained. Original report and pitch documents are preserved in [docs/archive](docs/archive/README.md); they describe an earlier snapshot.
